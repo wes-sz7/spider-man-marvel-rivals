@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia do Homem-Aranha</title>
+  <link rel="icon" href="icones/mascara.svg">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a class="pular" href="#principal" onclick="event.preventDefault(); document.getElementById('principal').focus()" data-t="pular">Pular para o conteúdo</a>
+  <div class="lateral">
+    <span class="descida" aria-hidden="true"><i><svg viewBox="0 0 32 37"><path fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 15L6 12L4 3M13 17L4 17L1 10M13 19L4 22L2 31M13 21L7 26L7 35M19 15L26 12L28 3M19 17L28 17L31 10M19 19L28 22L30 31M19 21L25 26L25 35"/><ellipse stroke="none" cx="16" cy="24" rx="5" ry="8"/><circle stroke="none" cx="16" cy="13" r="4"/></svg></i></span>
+    <a class="marca" href="#inicio">
+      <svg class="olhos" viewBox="0 0 120 64" aria-hidden="true"><path d="M55 47C50 27 30 12 7 8C3 27 12 50 33 56C45 59 54 56 55 47Z"/><path d="M65 47C70 27 90 12 113 8C117 27 108 50 87 56C75 59 66 56 65 47Z"/></svg>
+      <span data-t="marca">Guia do<br>Homem-Aranha</span>
+    </a>
+    <div class="busca">
+      <label for="busca" data-t="buscar">Buscar no guia</label>
+      <input id="busca" type="search" data-t-placeholder="exemplo" placeholder="Ex.: yoyo, Hela" autocomplete="off">
+      <ul id="resultados" hidden></ul>
+    </div>
+    <nav id="menu" data-t-aria-label="secoes" aria-label="Seções">
+      <a href="#inicio" data-t="inicio">Comece aqui</a>
+      <a href="#fundamentos" data-t="fundamentos">Fundamentos</a>
+      <a href="#tecnicas" data-t="tecnicas">Técnicas</a>
+      <a href="#combos" data-t="combos">Combos</a>
+      <a href="#personagens" data-t="personagens">Personagens</a>
+      <a href="#mapas" data-t="mapas">Mapas</a>
+    </nav>
+    <nav class="idiomas" data-t-aria-label="idioma" aria-label="Idioma">
+      <a href="?lang=pt" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a>
+      <a href="?lang=en" lang="en" hreflang="en" title="English">EN</a>
+      <a href="?lang=es" lang="es" hreflang="es" title="Español">ES</a>
+    </nav>
+  </div>
+  <main id="principal" tabindex="-1"></main>
+
+  <aside id="tocador" class="painel" aria-labelledby="titulo-video" hidden>
+    <div id="alca" role="separator" aria-orientation="vertical" data-t-aria-label="larguraVideo" aria-label="Largura do vídeo" tabindex="0" data-t-title="dicaLargura" title="Arraste para mudar a largura. Dois cliques voltam ao padrão."></div>
+    <div class="moldura">
+      <header>
+        <div>
+          <h2 id="titulo-video"></h2>
+          <p class="ficha-combo"></p>
+          <p><span class="contexto"></span> <span class="posicao"></span></p>
+        </div>
+        <button type="button" id="fechar" data-t="fechar" data-t-title="teclaEsc" title="Tecla Esc">Fechar</button>
+        <div class="golpes"></div>
+      </header>
+      <video controls loop muted playsinline></video>
+      <div class="controles">
+        <div role="group" data-t-aria-label="velocidade" aria-label="Velocidade">
+          <button type="button" data-t="x025" data-velocidade="0.25" aria-pressed="false">0,25x</button>
+          <button type="button" data-t="x05" data-velocidade="0.5" aria-pressed="false">0,5x</button>
+          <button type="button" data-t="normal" data-velocidade="1" aria-pressed="true">Normal</button>
+        </div>
+        <div role="group" data-t-aria-label="quadroAQuadro" aria-label="Quadro a quadro">
+          <button type="button" data-t="voltarQuadro" data-t-title="teclaVirgula" data-quadro="-1" title="Tecla vírgula">Voltar quadro</button>
+          <button type="button" data-t="avancarQuadro" data-t-title="teclaPonto" data-quadro="1" title="Tecla ponto">Avançar quadro</button>
+        </div>
+        <div role="group" data-t-aria-label="outrosVideos" aria-label="Outros vídeos">
+          <button type="button" id="anterior" data-t="anterior" data-t-title="setaEsq" title="Seta para a esquerda">Anterior</button>
+          <button type="button" id="proximo" data-t="proximo" data-t-title="setaDir" title="Seta para a direita">Próximo</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="conteudo/videos.js"></script>
+  <script src="conteudo/base.js"></script>
+  <script src="conteudo/personagens.js"></script>
+  <script src="conteudo/mapas.js"></script>
+  <script src="conteudo/legendas.js"></script>
+  <script src="conteudo/textos.js"></script>
+  <script src="conteudo/en.js"></script>
+  <script src="conteudo/es.js"></script>
+  <script src="conteudo/idioma.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
