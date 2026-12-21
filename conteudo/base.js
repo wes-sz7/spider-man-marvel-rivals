@@ -24,7 +24,7 @@ const GLOSSARIO = [
   ["Atordoamento", "stun", "Controle mais forte: você fica parado, sem agir."],
   ["Escudo extra", "overshield", "Vida temporária por cima da vida normal."],
   ["Entrada leve", "soft engage", "Entrar só para o inimigo gastar habilidades, e sair."],
-  ["Entrada pesada", "hard engage", "Entrar de verdade, para eliminar."],
+  ["Entrada pesada", "hard engage", "Entrar para eliminar."],
   ["Mergulho", "dive", "Atacar a linha de trás do time inimigo."],
   ["Proteção", "peel", "Quando o time inimigo gasta recursos para tirar você de cima do alvo."],
   ["Marcação", "marking", "Quando um inimigo vigia os pontos de onde você costuma atacar."],
@@ -43,11 +43,11 @@ const CONFIG = [
 ];
 
 const TREINO = [
-  ["Configure e aprenda os golpes", "Ajuste as opções mais abaixo, leia o glossário e teste cada golpe no modo treino até saber o que ele faz.", "#config"],
+  ["Configure e aprenda os golpes", "Ajuste as opções abaixo, leia o glossário e teste cada golpe no modo treino.", "#config"],
   ["Comece pelas entradas seguras", "Opener, Drive by e Downslam drive by. São curtas e ensinam a entrar, gastar o recurso do inimigo e sair.", "#combo-opener"],
-  ["Domine o cancelamento de animação", "É a base de todos os combos rápidos. O input buffering deixa isso bem mais fácil.", "#tec-buffer"],
-  ["Aprenda dois combos de eliminação", "O de 275 e o BNB. Os dois são fáceis e já resolvem boa parte das lutas.", "#combo-c275"],
-  ["Estude quando entrar", "Um combo perfeito na hora errada não elimina ninguém. Leia os fundamentos.", "#fundamentos"],
+  ["Domine o cancelamento de animação", "É a base dos combos rápidos. O input buffering facilita.", "#tec-buffer"],
+  ["Aprenda dois combos de eliminação", "O de 275 e o BNB. São fáceis e resolvem boa parte das lutas.", "#combo-c275"],
+  ["Estude quando entrar", "Um combo perfeito na hora errada não elimina ninguém.", "#fundamentos"],
   ["Suba para os combos médios", "Sokkombo, Simple swing e Hydro. Os pulos evitam que você seja atordoado no meio.", "#combo-sokkombo"],
   ["Por último, os difíceis", "Yoyo, GKR, The Ladder e o combo com Simbionte.", "#combo-yoyo"],
 ];
@@ -58,10 +58,10 @@ const FUNDAMENTOS = [
     ["Um bom ponto tem três coisas", ["Um kit de vida por perto.", "Vantagem de altura.", "Cobertura contra a linha de frente e os DPS inimigos."]],
     ["Como saber se te descobriram", ["Se você espia e ninguém atira nem olha para você, ainda não sabem que está ali.", "Se atiraram na sua posição, saia e procure outro ângulo."]],
     ["Se o seu ponto está sempre ocupado", ["Vá para outro ângulo. Você é o personagem mais rápido do jogo e costuma chegar antes de eles reagirem.", "Ou vença o 1 contra 1. Se ele estiver recebendo cura ou ajuda, desista e troque de ângulo.", "Nunca entre duas vezes seguidas pelo mesmo lugar."]],
-    ["Se te marcam o tempo todo", ["Provoque. Enquanto gastam tempo com você, não estão atirando no seu time, e isso já é valor.", "Para render mais, use puxões: para fora do mapa ou para o meio do seu time."]],
+    ["Se te marcam o tempo todo", ["Provoque: enquanto gastam tempo com você, não atiram no seu time.", "Para render mais, use puxões: para fora do mapa ou para o meio do seu time."]],
   ]},
   { id: "quem", titulo: "Quem atacar", blocos: [
-    ["Ordem de prioridade", ["1º: suportes.", "2º: DPS.", "3º: tanques.", "É um guia geral, não vale para toda situação."]],
+    ["Ordem de prioridade", ["1º: suportes.", "2º: DPS.", "3º: tanques."]],
     ["Proteção e marcação são coisas diferentes", ["Proteção: você já entrou, e eles gastam bolhas e tiros para te tirar do alvo. É mais fácil de enfrentar, porque gastam recursos.", "Marcação: vigiam os pontos de onde você entra. É mais difícil, porque você entra menos e eles gastam pouco."]],
     ["O que fazer quando te marcam ou protegem muito", ["Impeça as jogadas deles: dispute os ângulos que os DPS querem e segure os mergulhos deles.", "Busque puxões para fora do mapa ou para a sua linha de trás.", "Provoque quem te marca até gastar os recursos, e então elimine. É o melhor método, segundo o autor.", "Faça entradas leves até desistirem ou até abrir espaço para um combo rápido.", "Peça um segundo mergulhador, ou ajuda para quebrar o que te atrapalha, como os polvos e a bolha do Namor."]],
   ]},
@@ -84,7 +84,7 @@ const TECNICAS = [
       "**Gancho, sem teia:** gancho → cancelar no balanço → segurar o soco. A pancada sai quando a animação do balanço acaba. Se o balanço prender em algo, ela sai na hora, mas você gasta uma carga.",
       "**Gancho → puxão:** use se não quiser gastar teia ou se quiser puxar alguém para fora do mapa."] },
     { id: "buffer", nome: "Segurar o botão antes", en: "Input buffering", msg: "23/11/2025 11:02", texto: [
-      "O jogo aceita o comando antes da hora. Se você segurar a teia durante o combo, ela sai assim que for possível. Isso deixa os cancelamentos mais fáceis e constantes.",
+      "Segure a teia durante o combo e ela sai assim que for possível. Isso deixa os cancelamentos mais fáceis e constantes.",
       "Para cancelar animações: segure o soco e toque na teia, ou toque no balanço e depois na teia.",
       "**Cuidado:** com soco e teia segurados juntos, só a teia sai, porque ela tem prioridade.",
       "**Exemplo do yoyo:** o autor segura a teia e só toca no balanço."] },
@@ -92,7 +92,7 @@ const TECNICAS = [
       "**Versão fácil:** teia → pancada → voo até o alvo → gancho. Acerte o tempo para o voo conectar mesmo depois que a marca da teia some.",
       "**Versão difícil:** teia → gancho → cancelar no balanço → voo até o alvo.",
       "**Atenção:** cancelar o voo com o balanço tira o dano dele. Com o gancho não: ele espera o chute acertar e só então corta a animação."] },
-    { id: "ffame", nome: "FFAME stack", en: "FFAME stack", msg: "22/11/2025 16:17", texto: ["Coloque o voo até o alvo e o gancho no mesmo botão. Os dois golpes saem quase juntos, e fica bem mais fácil de fazer."] },
+    { id: "ffame", nome: "FFAME stack", en: "FFAME stack", msg: "22/11/2025 16:17", texto: ["Coloque o voo até o alvo e o gancho no mesmo botão: os dois saem quase juntos."] },
     { id: "simples", nome: "Pancada e eliminação mais rápidas", en: "Simple swing", msg: "28/01/2026 09:46", texto: [
       "**Pancada mais rápida:** use o balanço simples para cancelar o gancho, ou qualquer golpe.",
       "**Eliminação mais rápida:** depois do primeiro soco, toque no balanço simples sem chegar a sair do chão. O soco e a teia saem quase como um só golpe.",
@@ -113,13 +113,13 @@ const TECNICAS = [
     { id: "jitward", nome: "Quique do Jitward", en: "The Jitward bounce", msg: "28/01/2026 09:37", texto: ["Segure o soco enquanto faz B-hop. Se você errar o tempo, não perde toda a velocidade. Ótimo para treinar o B-hop."] },
     { id: "longo", nome: "Balanço longo", en: "Long swing", msg: "06/12/2025 14:01", texto: [
       "Olhe para o braço do Spider-Man. Quando a visão abrir, ou a teia estiver para soltar, vire cerca de 180°. Não precisa ser exato.",
-      "É prática. **Evite:** balançar tão baixo que o pé toca o chão, balançar alto demais com teia curta, não olhar para o ponto de apoio e chegar perto demais dele."] },
+      "**Evite:** balançar tão baixo que o pé toca o chão, balançar alto demais com teia curta, não olhar para o ponto de apoio e chegar perto demais dele."] },
     { id: "escalada", nome: "Escalada mais rápida", en: "Faster crawl", msg: "20/07/2025 12:11", texto: ["Coloque o pulo na roda do mouse e gire enquanto escala. A parede precisa ser reta, sem relevo."] },
-    { id: "infinito", nome: "Balanço simples infinito", en: "Infinite simple swing", msg: "28/01/2026 09:48", texto: ["Onde a teia não tem onde prender, como em teto baixo ou área sem construções altas, o balanço simples não gasta carga. Use à vontade."] },
+    { id: "infinito", nome: "Balanço simples infinito", en: "Infinite simple swing", msg: "28/01/2026 09:48", texto: ["Onde a teia não tem onde prender, como em teto baixo ou área sem construções altas, o balanço simples não gasta carga."] },
   ]},
   { grupo: "Puxões e respostas", itens: [
     { id: "foramapa", nome: "Puxar para fora do mapa", en: "Off-map pulls", msg: "20/07/2025 12:43", texto: [
-      "Exige dominar a movimentação e o cancelamento do gancho. São cinco jeitos:",
+      "Exige dominar a movimentação e o cancelamento do gancho.",
       "**1. Da borda:** pulo → puxão → pulo.",
       "**2. Com B-hop:** inclua o puxão no meio do B-hop.",
       "**3. B-hop com gancho:** dê o gancho no B-hop e cancele no puxão, em vez da teia.",
@@ -140,14 +140,14 @@ const TECNICAS = [
 
 // dif: 1 fácil, 2 médio, 3 difícil
 const COMBOS = [
-  { id: "opener", nome: "Opener", dif: 1, dano: "200", msg: "14/08/2026 05:47", seq: ["D","C","U","X"], uso: "Muito dano de uma vez, para forçar o inimigo a gastar habilidades. Entre, bata e saia." },
+  { id: "opener", nome: "Opener", dif: 1, dano: "200", msg: "14/08/2026 05:47", seq: ["D","C","U","X"], uso: "Muito dano de uma vez, para forçar o inimigo a gastar habilidades." },
   { id: "driveby", nome: "Drive by", dif: 1, dano: "145", msg: "22/11/2025 11:25", seq: ["C","B","U","X"], uso: "Ótimo para forçar atordoamentos e controles. Passe pelo alvo, dê o gancho e deixe o embalo te levar embora." },
   { id: "c275", nome: "Combo de 275", dif: 1, dano: "275", msg: "22/11/2025 04:06", seq: ["C","D","C","U"], uso: "Pegar o inimigo de surpresa. É tão rápido que funciona mesmo quando estão te marcando." },
-  { id: "bnb", nome: "BNB", en: "Bread and Butter", dif: 1, dano: "330 ou 260", msg: "09/12/2026 05:52", seq: ["C","T","S","C","D"], seq2: ["C","C","T","U","S","C"], rot: "Versão pancada: 330", rot2: "Versão só teias: 260", dano1: "330", dano2: "260", video2: "bnb_cluster_cluster", uso: "O combo do dia a dia, com dano rápido. Na versão só teias, você pode mudar a ordem delas como preferir." },
+  { id: "bnb", nome: "BNB", en: "Bread and Butter", dif: 1, dano: "330 ou 260", msg: "09/12/2026 05:52", seq: ["C","T","S","C","D"], seq2: ["C","C","T","U","S","C"], rot: "Versão pancada: 330", rot2: "Versão só teias: 260", dano1: "330", dano2: "260", video2: "bnb_cluster_cluster", uso: "O combo do dia a dia, com dano rápido. Na versão só teias, a ordem delas é livre." },
   { id: "rbnb", nome: "Reverse BNB", dif: 1, dano: "330", msg: "04/09/2026 13:46", seq: ["C","D","C","T","U"], uso: "Entrar e sair rápido. É o combo mais recomendado nas fichas, mas dá para curar através dele se o alvo não estiver sob foco." },
   { id: "rubnb", nome: "Reverse UBNB", en: "Reverse Uppercut BNB", dif: 1, dano: "345", msg: "03/10/2026 03:55", seq: ["C","U","C","T","U"], uso: "Versão com dois ganchos, que também controla o alvo. Também pode ser curado se o alvo não estiver sob foco." },
   { id: "fake", nome: "Combos falsos", en: "Fake combos", dif: 1, dano: "Varia", msg: "14/08/2026 05:56", uso: "Comece qualquer combo com o puxão e pare no meio, assim que o inimigo gastar a habilidade. Às vezes é o único jeito de arrancar, por exemplo, o teleporte da Raposa Branca." },
-  { id: "tanque", nome: "Triturador de tanque", en: "Tank shredder", dif: 1, dano: "Varia", msg: "14/08/2026 06:01", uso: "Não existe sequência fixa. Improvise com o que tiver, sempre emendando teia com soco ou gancho. Se o tanque for imune a controle, mas não a atordoamento, encaixe um puxão para congelá-lo." },
+  { id: "tanque", nome: "Triturador de tanque", en: "Tank shredder", dif: 1, dano: "Varia", msg: "14/08/2026 06:01", uso: "Sem sequência fixa: improvise, sempre emendando teia com soco ou gancho. Se o tanque for imune a controle, mas não a atordoamento, encaixe um puxão para congelá-lo." },
   { id: "ddriveby", nome: "Downslam drive by", dif: 2, dano: "130", msg: "14/08/2026 05:49", seq: ["C","D","X"], uso: "Troca o Drive by sem gastar o gancho. É um pouco melhor contra personagens que voam." },
   { id: "saporeon", nome: "Saporeon + FFAME stack", dif: 2, dano: "255", msg: "22/11/2025 09:44", seq: ["C","D","T","U"], uso: "Muito rápido. Médio se o voo e o gancho estiverem no mesmo botão, difícil se não estiverem." },
   { id: "nostun", nome: "No stun", dif: 2, dano: "300", msg: "22/11/2025 16:06", seq: ["C","Z","U","S","C","G","D"], uso: "Depois do gancho, o inimigo tenta te atordoar. O puxão congela ele antes, e o atordoamento não acerta." },
@@ -156,7 +156,7 @@ const COMBOS = [
   { id: "weave", nome: "Quick weave", dif: 2, dano: "275", msg: "06/09/2026 16:02", seq: ["C","J","M","C","J","U","S","C"], uso: "Para quando o puxão está em recarga e o alvo não recebe cura. Não precisa de team-up." },
   { id: "extsokk", nome: "Extended sokkombo", dif: 2, dano: "370", msg: "03/09/2026 12:20", seq: ["C","G","M","C","M","J","C","J","U"], uso: "Supera a cura da bolha com mergulho do Jeff e a do drone do Ultron. Sem os pulos, você pode ser controlado no meio." },
   { id: "hydro", nome: "Hydro", dif: 2, dano: "370", msg: "03/09/2026 14:38", seq: ["C","G","M","C","SS","M","J","C","J","U"], uso: "Muito dano concentrado. Sem os pulos, você pode ser controlado no meio." },
-  { id: "dodge", nome: "Combos com esquiva", en: "Dodge combos", dif: 2, semdif: true, dano: "Varia", msg: "03/09/2026 12:22", uso: "São os combos normais, mas segurando A ou D para se mover durante a execução. Também vale incluir pulos, como no Sokkombo, ou entrar várias vezes no mesmo mergulho." },
+  { id: "dodge", nome: "Combos com esquiva", en: "Dodge combos", dif: 2, semdif: true, dano: "Varia", msg: "03/09/2026 12:22", uso: "Qualquer combo, segurando A ou D para se mover durante a execução. Também vale incluir pulos, como no Sokkombo, ou entrar várias vezes no mesmo mergulho." },
   { id: "yoyo", nome: "Swing cancel yoyo", dif: 3, dano: "300", msg: "22/11/2025 09:46", credito: "icegawd", seq: ["G","J","S","C","U","S","D"], uso: "Tira o alvo de dentro da ultimate de Manto e Adaga e da área das lâmpadas do Loki. Também dificulta a cura vinda do outro suporte. Se não conseguir o primeiro cancelamento, pule: o dano é o mesmo, só fica mais lento." },
   { id: "gkr", nome: "The GKR", dif: 3, dano: "285", msg: "06/09/2026 16:04", seq: ["M","M","C","G","M","C","U"], uso: "O combo ideal contra o Jeff: elimina mesmo com a cura da bolha. Não precisa de precisão, só segure o soco o tempo todo." },
   { id: "ladder", nome: "The Ladder", dif: 3, dano: "305", msg: "08/09/2026 04:12", seq: ["Y","S","C","U","S","C","D"], uso: "Leva o inimigo para o alto, onde ele não consegue usar habilidades de chão, como a bolha de Manto e Adaga. Precisa do Simbionte." },
