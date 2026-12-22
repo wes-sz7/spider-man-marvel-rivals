@@ -221,7 +221,7 @@ const nivel = (dif) => `<span class="nivel"><span class="pontos" aria-hidden="tr
 
 const dadosCombo = (c) => `${c.semdif ? "" : nivel(c.dif)}<span class="dano">${T.dano} <b>${esc(c.dano)}</b></span>`;
 
-const cabecalho = (titulo, texto) => `<header class="topo"><h1>${titulo}</h1><p>${texto}</p></header>`;
+const cabecalho = (titulo, texto) => `<header class="topo"><h1>${titulo}</h1>${texto ? `<p>${texto}</p>` : ""}</header>`;
 
 const filtros = (nome, opcoes, escolhido) => `<div class="filtros" role="group" aria-label="${nome}">${opcoes.map(([v, t]) =>
   `<button type="button" data-filtro="${v}" aria-pressed="${v === escolhido}">${t}</button>`).join("")}</div>`;
@@ -235,11 +235,10 @@ function telaInicio() {
   <a class="tira" href="#combo-gkr" aria-label="${T.verGkr}">${[1, 2, 3].map((n) => `<span><img src="icones/capa-${n}.jpg" alt=""></span>`).join("")}</a>
   <header class="abertura">
     <h1>${T.titulo}</h1>
-    <p>${T.abertura(Object.values(VIDEOS).flat().length)}</p>
+    <p>${T.abertura}</p>
   </header>
   <section>
     <h2>${T.porOnde}</h2>
-    <p class="nota">${T.notaOrdem}</p>
     <ol class="trilha">${TREINO.map(([t, d, link]) => `<li><a href="${link}">${esc(t)}</a><p>${esc(d)}</p></li>`).join("")}</ol>
   </section>
   <section id="config">
@@ -249,7 +248,6 @@ function telaInicio() {
   </section>
   <section id="glossario">
     <h2>${T.glossario}</h2>
-    <p>${T.glossarioTexto}</p>
     <dl class="tabela">${GLOSSARIO.map(([n, en, d, desenho]) => `<div><dt>${icone(desenho)}${esc(n)}${miudo(en)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>
   </section>
   <footer class="creditos">
@@ -258,7 +256,7 @@ function telaInicio() {
   </footer>`;
 }
 
-const telaFundamentos = () => cabecalho(T.fundamentos, T.fundamentosTexto) +
+const telaFundamentos = () => cabecalho(T.fundamentos) +
   FUNDAMENTOS.map((parte) => `<section id="${parte.id}" class="fundamento"><h2>${esc(parte.titulo)}</h2><div>${parte.blocos.map(([t, itens]) =>
     `<h3>${esc(t)}</h3><ul>${itens.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`).join("")}</div></section>`).join("");
 
@@ -335,7 +333,7 @@ function telaPersonagens(id) {
       <ul id="lista-p">${listaPersonagens(p)}</ul>
     </aside>
     <div class="detalhe">${p ? `<a class="voltar" href="#personagens">${T.todosPersonagens}</a>${fichaPersonagem(p)}` :
-      cabecalho(T.personagens, T.personagensTexto) + `<p>${T.fichas}</p>`}</div>
+      cabecalho(T.personagens)}</div>
   </div>`;
 }
 
